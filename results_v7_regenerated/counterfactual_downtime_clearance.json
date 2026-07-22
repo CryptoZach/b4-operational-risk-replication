@@ -1,0 +1,74 @@
+{
+  "description": "Section 6.5 counterfactual clearance for a within-season downtime-count rule",
+  "season_days": 90,
+  "p_down_per_epoch": 0.005,
+  "t_recover_mean_days": 3,
+  "t_recover_cap_days": 42,
+  "monte_carlo_paths": 400000,
+  "seed": 42,
+  "mean_seasonal_downdays_clustered": 1.5225,
+  "mean_seasonal_downdays_independent": 0.45,
+  "note": "Independent-day figures are the exact Binomial(90, 0.005) cumulative used in the earlier text; clustered figures are the model's own episodic process. Under clustering the count rule clears far more gradually and does not saturate across the swept range.",
+  "series": [
+    {
+      "threshold": 0.99,
+      "down_days_allowed": 0,
+      "clearance_independent_binomial": 0.63691,
+      "clearance_clustered_montecarlo": 0.63769
+    },
+    {
+      "threshold": 0.98,
+      "down_days_allowed": 1,
+      "clearance_independent_binomial": 0.92496,
+      "clearance_clustered_montecarlo": 0.72132
+    },
+    {
+      "threshold": 0.97,
+      "down_days_allowed": 2,
+      "clearance_independent_binomial": 0.98937,
+      "clearance_clustered_montecarlo": 0.78629
+    },
+    {
+      "threshold": 0.96,
+      "down_days_allowed": 3,
+      "clearance_independent_binomial": 0.99887,
+      "clearance_clustered_montecarlo": 0.83674
+    },
+    {
+      "threshold": 0.95,
+      "down_days_allowed": 4,
+      "clearance_independent_binomial": 0.9999,
+      "clearance_clustered_montecarlo": 0.87577
+    },
+    {
+      "threshold": 0.94,
+      "down_days_allowed": 5,
+      "clearance_independent_binomial": 0.99999,
+      "clearance_clustered_montecarlo": 0.90575
+    },
+    {
+      "threshold": 0.93,
+      "down_days_allowed": 6,
+      "clearance_independent_binomial": 1.0,
+      "clearance_clustered_montecarlo": 0.92867
+    },
+    {
+      "threshold": 0.92,
+      "down_days_allowed": 7,
+      "clearance_independent_binomial": 1.0,
+      "clearance_clustered_montecarlo": 0.94615
+    },
+    {
+      "threshold": 0.91,
+      "down_days_allowed": 8,
+      "clearance_independent_binomial": 1.0,
+      "clearance_clustered_montecarlo": 0.9594
+    },
+    {
+      "threshold": 0.9,
+      "down_days_allowed": 9,
+      "clearance_independent_binomial": 1.0,
+      "clearance_clustered_montecarlo": 0.96937
+    }
+  ]
+}

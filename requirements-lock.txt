@@ -1,0 +1,18 @@
+# Exact environment of the 2026-07-21 v7 regeneration run.
+#
+# requirements.txt states floors (numpy>=1.24 and similar). Floors do not pin a random number
+# stream. The 2026-07-21 audit found that the archived result set does not reproduce from the
+# committed source, and could NOT distinguish a source change from a numpy stream change,
+# precisely because no exact environment was ever recorded. This file exists so that the next
+# audit does not face the same ambiguity.
+#
+# Recorded from the interpreter that produced the v7 result set:
+#   Python   3.14.5
+#   platform macOS-15.7.5-arm64-arm-64bit-Mach-O (arm64)
+
+numpy==2.4.3
+pandas==3.0.1
+matplotlib==3.10.8
+scipy==1.17.1
+seaborn==0.13.2
+networkx==3.6.1

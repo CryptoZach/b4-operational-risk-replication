@@ -1,0 +1,32 @@
+{
+  "p_down_bug": {
+    "confirmed": true,
+    "fix_applied": true,
+    "sweep_now_varies": true,
+    "p_down_001_final_N": 10834,
+    "p_down_005_final_N": 9460,
+    "p_down_020_final_N": 11710
+  },
+  "reputation_threshold": {
+    "critical_threshold": 0.9,
+    "critical_delta_rep": null,
+    "recommendation": "Lower uptime threshold to 0.9 for DePIN protocols"
+  },
+  "regulatory_ensemble": {
+    "pid_oprisk_mean": 10585.0,
+    "pid_oprisk_5pct": 9225.0,
+    "pid_oprisk_cv": 0.08,
+    "static_oprisk_mean": 8821.0,
+    "static_oprisk_5pct": 1466.0,
+    "static_oprisk_cv": 0.5129,
+    "seed42_percentile_in_distribution": 30.0
+  },
+  "rho_reversal": {
+    "reversal_rho": 0.01,
+    "rho_010_mean_N": 10234.0,
+    "rho_010_cv": 0.085,
+    "rho_030_mean_N": 10641.0,
+    "rho_030_cv": 0.0835,
+    "monotonic": false
+  }
+}

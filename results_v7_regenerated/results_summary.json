@@ -1,0 +1,26 @@
+{
+  "baseline": {
+    "competitor_pid_mean": 10088.0,
+    "competitor_pid_cv": 0.0935,
+    "competitor_pid_5pct": 8444.0,
+    "competitor_static_mean": 8633.0,
+    "competitor_static_cv": 0.5176,
+    "competitor_static_5pct": 1764.0,
+    "variance_compression_ratio": 5.53
+  },
+  "oprisk": {
+    "competitor_pid_mean": 10234.0,
+    "competitor_pid_cv": 0.085,
+    "competitor_pid_5pct": 9161.0,
+    "competitor_static_mean": 8957.0,
+    "competitor_static_cv": 0.4564,
+    "competitor_static_5pct": 2357.0,
+    "variance_compression_ratio": 5.37
+  },
+  "hypotheses": {
+    "h1_degradation_ratio": 1.03,
+    "h2_flash_crash_max_drop_pct": 25.0,
+    "h3_avg_reputation_oprisk": 0.1722,
+    "h4_static_gap_widened": false
+  }
+}

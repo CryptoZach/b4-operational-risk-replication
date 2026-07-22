@@ -1,0 +1,118 @@
+{
+  "source_finals": "working/results_v7_regenerated/results_all3/headline_ensemble_finals.csv",
+  "n_seeds": 30,
+  "n_boot": 20000,
+  "seed": 42,
+  "p_ratio_exceeds_1": {
+    "competitor": {
+      "economic_only": {
+        "ratio": 5.534,
+        "ratio_ci95": [
+          3.617,
+          8.366
+        ],
+        "p_ratio_gt_1": 1.0
+      },
+      "with_op_risk": {
+        "ratio": 5.372,
+        "ratio_ci95": [
+          3.552,
+          7.696
+        ],
+        "p_ratio_gt_1": 1.0
+      }
+    },
+    "regulatory": {
+      "economic_only": {
+        "ratio": 3.189,
+        "ratio_ci95": [
+          1.298,
+          5.386
+        ],
+        "p_ratio_gt_1": 0.9849
+      },
+      "with_op_risk": {
+        "ratio": 6.41,
+        "ratio_ci95": [
+          4.126,
+          9.458
+        ],
+        "p_ratio_gt_1": 1.0
+      }
+    },
+    "bear": {
+      "economic_only": {
+        "ratio": 4.34,
+        "ratio_ci95": [
+          3.131,
+          6.606
+        ],
+        "p_ratio_gt_1": 1.0
+      },
+      "with_op_risk": {
+        "ratio": 4.953,
+        "ratio_ci95": [
+          3.558,
+          7.457
+        ],
+        "p_ratio_gt_1": 1.0
+      }
+    }
+  },
+  "pid_cv_change": {
+    "competitor": {
+      "cv_pid_economic_only": 0.0935,
+      "cv_pid_with_op_risk": 0.085,
+      "change": -0.0086,
+      "change_ci95": [
+        -0.0351,
+        0.018
+      ],
+      "distinguishable_from_zero": false
+    },
+    "regulatory": {
+      "cv_pid_economic_only": 0.0963,
+      "cv_pid_with_op_risk": 0.08,
+      "change": -0.0163,
+      "change_ci95": [
+        -0.0438,
+        0.0138
+      ],
+      "distinguishable_from_zero": false
+    },
+    "bear": {
+      "cv_pid_economic_only": 0.2217,
+      "cv_pid_with_op_risk": 0.1994,
+      "change": -0.0223,
+      "change_ci95": [
+        -0.1067,
+        0.062
+      ],
+      "distinguishable_from_zero": false
+    }
+  },
+  "power_regulatory_delta": {
+    "method": "nested bootstrap; outer draws a synthetic n-seed experiment by resampling the empirical ensembles, inner bootstraps its two-sided ratio-change interval; power is the share whose interval excludes zero",
+    "m_outer": 800,
+    "m_inner": 1500,
+    "table": {
+      "n_30": {
+        "alpha_0.05": 0.497,
+        "alpha_0.0167": 0.359
+      },
+      "n_60": {
+        "alpha_0.05": 0.826,
+        "alpha_0.0167": 0.689
+      },
+      "n_120": {
+        "alpha_0.05": 0.976,
+        "alpha_0.0167": 0.961
+      },
+      "n_240": {
+        "alpha_0.05": 1.0,
+        "alpha_0.0167": 1.0
+      }
+    },
+    "observed_delta": 3.221
+  }
+}

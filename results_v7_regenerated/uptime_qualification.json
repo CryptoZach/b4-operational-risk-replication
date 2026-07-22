@@ -1,0 +1,97 @@
+{
+  "paths": 100000,
+  "seed": 42,
+  "threshold": 0.99,
+  "cohorts": {
+    "entrant": {
+      "0": {
+        "share_above_threshold": 0.02326,
+        "mass_at_ceiling": 0.00651,
+        "mean_uptime": 0.94987
+      },
+      "90": {
+        "share_above_threshold": 0.11836,
+        "mass_at_ceiling": 0.03196,
+        "mean_uptime": 0.94174
+      },
+      "180": {
+        "share_above_threshold": 0.10911,
+        "mass_at_ceiling": 0.0297,
+        "mean_uptime": 0.93165
+      },
+      "365": {
+        "share_above_threshold": 0.09074,
+        "mass_at_ceiling": 0.02534,
+        "mean_uptime": 0.91383
+      },
+      "730": {
+        "share_above_threshold": 0.06912,
+        "mass_at_ceiling": 0.01913,
+        "mean_uptime": 0.88609
+      },
+      "1095": {
+        "share_above_threshold": 0.0576,
+        "mass_at_ceiling": 0.01551,
+        "mean_uptime": 0.86422
+      },
+      "1460": {
+        "share_above_threshold": 0.05213,
+        "mass_at_ceiling": 0.01385,
+        "mean_uptime": 0.84537
+      },
+      "1825": {
+        "share_above_threshold": 0.04656,
+        "mass_at_ceiling": 0.01314,
+        "mean_uptime": 0.83033
+      }
+    },
+    "founder": {
+      "0": {
+        "share_above_threshold": 0.2769,
+        "mass_at_ceiling": 0.12329,
+        "mean_uptime": 0.95225
+      },
+      "90": {
+        "share_above_threshold": 0.13638,
+        "mass_at_ceiling": 0.03799,
+        "mean_uptime": 0.93757
+      },
+      "180": {
+        "share_above_threshold": 0.11087,
+        "mass_at_ceiling": 0.03033,
+        "mean_uptime": 0.92669
+      },
+      "365": {
+        "share_above_threshold": 0.08747,
+        "mass_at_ceiling": 0.02371,
+        "mean_uptime": 0.90878
+      },
+      "730": {
+        "share_above_threshold": 0.06759,
+        "mass_at_ceiling": 0.01822,
+        "mean_uptime": 0.88164
+      },
+      "1095": {
+        "share_above_threshold": 0.05703,
+        "mass_at_ceiling": 0.01654,
+        "mean_uptime": 0.85982
+      },
+      "1460": {
+        "share_above_threshold": 0.05057,
+        "mass_at_ceiling": 0.01411,
+        "mean_uptime": 0.84225
+      },
+      "1825": {
+        "share_above_threshold": 0.04595,
+        "mass_at_ceiling": 0.01247,
+        "mean_uptime": 0.82734
+      }
+    }
+  },
+  "stationary": {
+    "share_above_threshold": 0.02609,
+    "mass_at_ceiling": 0.00759
+  },
+  "predicted_steady_state_reputation_at_year5_rate": 0.2638,
+  "predicted_steady_state_reputation_at_stationary_rate": 0.1478
+}

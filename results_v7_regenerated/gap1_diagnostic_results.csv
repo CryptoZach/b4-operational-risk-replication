@@ -1,0 +1,5 @@
+seed,timestep,scenario,emission_model,op_risk,N,E,B,F_daily,P,C,T,s2r,bme,slashed_total,fraud_captured_pct,op_slashed_total,op_exited_total,pid_integral,pid_emission_rate,avg_reputation,downtime_count,diagnostic_id
+42,1824,competitor,pid,True,11409,27397.0,20.65,534.57,7.838613,0.0,602504241,0.000754,0.000754,452479614,0.0009,24627,1484,-5.0,0.25,0.0268,2326,high_pdown_no_corr
+42,1824,regulatory,pid,True,11369,27397.0,21.59,673.74,9.87429,0.0,567753215,0.000788,0.000788,417740341,0.0008,12874,1545,-5.0,0.25,0.0277,2295,high_pdown_no_corr
+42,1824,competitor,pid,True,10402,46682.0,74.19,425.26,1.620825,60321964.0,514136122,0.001589,0.001589,364120701,0.0003,15421,1491,-3.5982,0.426,0.2798,5,low_pdown_corr_only
+42,1824,regulatory,pid,True,11527,60392.0,89.51,721.69,2.46451,89404859.0,483938614,0.001482,0.001482,333917769,0.0003,20845,1462,-2.1815,0.5511,0.2382,3,low_pdown_corr_only
